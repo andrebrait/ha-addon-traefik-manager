@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.16.0
+
+- Traefik Manager 1.16.0: https://github.com/chr0nzz/traefik-manager/releases/tag/v1.16.0
+
 ## 1.15.9
 
 - Traefik Manager 1.15.9: https://github.com/chr0nzz/traefik-manager/releases/tag/v1.15.9
